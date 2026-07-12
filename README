@@ -1,5 +1,0 @@
-A really simple VXI-11 server.
-
-Only responds to "*IDN?"
-
-apt-get install build-essential cmake libtirpc-dev rpcsvc-proto
